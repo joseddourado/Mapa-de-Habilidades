@@ -1,4 +1,4 @@
-# Mapa de Habilidades — José
+# Mapa de Habilidades
 
 **Habilidades principais:** Leitura; Ensinar; Aprender novas atividades.
 
