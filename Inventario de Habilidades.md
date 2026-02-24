@@ -1,6 +1,6 @@
-# Etapa 1 — Inventário de Habilidades
+# Inventário de Habilidades
 
-**Nome:** José  
+**Nome:** José Dias Dourado Junior
 **Habilidades favoritas:** Leitura; Ensinar; Aprender novas atividades.
 
 ## Tabela de habilidades
@@ -13,10 +13,10 @@
 | Pesquisa e curadoria de conteúdo | Organização; foco | Roteiro de estudo personalizado |
 | Uso básico de Google Docs/Slides | Feedback construtivo | Revisão e edição de textos curtos |
 
-## 3 habilidades principais (destacadas)
+## 3 habilidades principais
 1. **Leitura** — transformar textos longos em resumos acionáveis.  
 2. **Ensinar** — aulas práticas e didáticas adaptadas ao aluno.  
 3. **Aprender novas atividades** — criar planos rápidos para dominar habilidades.
 
-## Proposta de valor (1 linha)
+## Proposta de valor
 Ajudo pessoas a aprenderem mais rápido através de resumos práticos, aulas e planos de estudo personalizados.
